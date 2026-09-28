@@ -6,5 +6,4 @@ dist/
 # job data — email rows never go in git
 data/
 *.local
-.env
-.env.*
+config.bat
