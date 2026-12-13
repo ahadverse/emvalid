@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch --env-file-if-exists=../../.env src/index.ts",
-    "start": "node --env-file-if-exists=../../.env src/index.ts",
+    "dev": "node init && node --watch --env-file-if-exists=../../.env src/index.ts",
+    "start": "node init && node --env-file-if-exists=../../.env src/index.ts",
     "verify": "node --env-file-if-exists=../../.env src/verify-file.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "node --test \"test/**/*.test.ts\""

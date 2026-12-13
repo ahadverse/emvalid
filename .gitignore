@@ -6,8 +6,7 @@ dist/
 # job data — email rows never go in git
 data/
 *.local
-.env
-.env.*
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
